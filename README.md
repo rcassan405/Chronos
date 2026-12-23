@@ -21,3 +21,10 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 - Edición de eventos, renombrado y búsqueda.
 - Comparación de ramas por eventos diferentes.
 - Importación JSON validada y continuidad de datos v1.
+
+## Novedades v3
+
+- Vista gráfica de ramas y métricas de intervalo temporal.
+- Combinar eventos sin duplicados y eliminar ramas.
+- Exportar todas las historias en Markdown, guardar procedencia de bifurcaciones.
+- Tema claro/oscuro independiente, con preferencia local.
