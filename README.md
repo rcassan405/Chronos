@@ -32,3 +32,9 @@ HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corr
 ## Versión 4
 
 Explorador por intervalo de años y duplicación completa de ramas.
+
+## Versión 5
+
+Gráfico de densidad de acontecimientos por década de la rama activa.
+
+Biblioteca de hasta 12 espacios locales: Cronologías y ramas. Carga y deshacer carga.
