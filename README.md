@@ -15,3 +15,9 @@ Sube los archivos a un repositorio propio. En Settings → Pages, selecciona Dep
 
 ## Tecnología
 HTML, CSS y JavaScript nativos. Los datos se guardan en el navegador cuando corresponde. No requiere claves ni servicios externos.
+
+## Novedades v2
+
+- Edición de eventos, renombrado y búsqueda.
+- Comparación de ramas por eventos diferentes.
+- Importación JSON validada y continuidad de datos v1.
